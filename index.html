@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <center style="display: flex; position: absolute;top: 0%;">
+            <h1 style="font-size: 100px; color: darkslategrey;">Calculator</h1>
+        </center>
+
+
+        <form action="" class="calc">
+            <div class="disply">
+                <input type="text" class="disply" name="disply">
+            </div>
+
+            <div class="r1">
+                <input type="button" value="AC" style="background-color:  rgb(165, 165, 165);"
+                    onclick="disply.value =' '">
+                <input type="button" value="DE" style="background-color: rgb(165, 165, 165);"
+                    onclick="disply.value= disply.value.toString().slice(0,-1)">
+                <input type="button" value="." style="background-color:  rgb(165, 165, 165);"
+                    onclick="disply.value +='.'">
+                <input type="button" value="/" style="background-color: orange;" onclick="disply.value +='/'">
+            </div>
+            <div class="r1">
+                <input type="button" value="7" onclick="disply.value +='7'">
+                <input type="button" value="8" onclick="disply.value +='8'">
+                <input type="button" value="9" onclick="disply.value +='9'">
+                <input type="button" value="*" style="background-color: orange;" onclick="disply.value +='*'">
+            </div>
+            <div class="r1">
+                <input type="button" value="4" onclick="disply.value +='4'">
+                <input type="button" value="5" onclick="disply.value +='5'">
+                <input type="button" value="6" onclick="disply.value +='6'">
+                <input type="button" value="-" style="background-color: orange;" onclick="disply.value +='-'">
+            </div>
+            <div class="r1">
+                <input type="button" value="1" onclick="disply.value +='1'">
+                <input type="button" value="2" onclick="disply.value +='2'">
+                <input type="button" value="3" onclick="disply.value +='3'">
+                <input type="button" value="+" style="background-color: orange;" onclick="disply.value +='+'">
+            </div>
+            <div class="r1">
+                <input type="button" value="00" style="width: 40%;border-radius: 25% 25%;"
+                    onclick="disply.value +='00'">
+
+                <input type="button" value="0" onclick="disply.value +='0'">
+                <input type="button" value="=" style="background-color: orange;"
+                    onclick="disply.value= eval(disply.value)">
+
+            </div>
+        </form>
+
+    </div>
+</body>
+
+</html>
